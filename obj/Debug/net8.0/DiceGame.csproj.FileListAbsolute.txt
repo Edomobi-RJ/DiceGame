@@ -1,0 +1,14 @@
+/Users/mac/Desktop/DiceGame/bin/Debug/net8.0/DiceGame
+/Users/mac/Desktop/DiceGame/bin/Debug/net8.0/DiceGame.deps.json
+/Users/mac/Desktop/DiceGame/bin/Debug/net8.0/DiceGame.runtimeconfig.json
+/Users/mac/Desktop/DiceGame/bin/Debug/net8.0/DiceGame.dll
+/Users/mac/Desktop/DiceGame/bin/Debug/net8.0/DiceGame.pdb
+/Users/mac/Desktop/DiceGame/obj/Debug/net8.0/DiceGame.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/Desktop/DiceGame/obj/Debug/net8.0/DiceGame.AssemblyInfoInputs.cache
+/Users/mac/Desktop/DiceGame/obj/Debug/net8.0/DiceGame.AssemblyInfo.cs
+/Users/mac/Desktop/DiceGame/obj/Debug/net8.0/DiceGame.csproj.CoreCompileInputs.cache
+/Users/mac/Desktop/DiceGame/obj/Debug/net8.0/DiceGame.dll
+/Users/mac/Desktop/DiceGame/obj/Debug/net8.0/refint/DiceGame.dll
+/Users/mac/Desktop/DiceGame/obj/Debug/net8.0/DiceGame.pdb
+/Users/mac/Desktop/DiceGame/obj/Debug/net8.0/DiceGame.genruntimeconfig.cache
+/Users/mac/Desktop/DiceGame/obj/Debug/net8.0/ref/DiceGame.dll
